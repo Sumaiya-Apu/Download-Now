@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>বাচ্চাদের নতুন কালেকশন দেখতে ডাউনলোড করুন</title>
+    <style>
+        /* বেসিক স্টাইল */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: white;
+            overflow-x: hidden;
+            position: relative; /* ভিডিও ব্যাকগ্রাউন্ডের জন্য */
+        }
+
+        /* ভিডিও ব্যাকগ্রাউন্ড */
+        #video-background {
+            position: fixed;
+            right: 0;
+            bottom: 0;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            z-index: -1;
+            background-size: cover;
+            filter: brightness(0.4); /* ভিডিওর উজ্জ্বলতা কমানো হয়েছে যাতে টেক্সট ভালোভাবে দেখা যায় */
+        }
+
+        /* ব্যাকগ্রাউন্ড ওভারলে (ভিডিওর ওপর একটি হালকা কালো আস্তরণ) */
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5); /* কালো আস্তরণ */
+            z-index: 0;
+        }
+
+        /* হিরো সেকশন */
+        .hero-section {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            z-index: 1; /* কন্টেন্ট ভিডিওর ওপর দেখানোর জন্য */
+        }
+
+        /* নেভিগেশন বার */
+        nav {
+            position: absolute;
+            top: 20px;
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            z-index: 2; /* নেভিগেশন ভিডিওর ওপর দেখানোর জন্য */
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 14px;
+        }
+
+        /* মূল কন্টেন্ট */
+        h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        p {
+            font-size: 18px;
+            max-width: 80%;
+            margin-bottom: 30px;
+            line-height: 1.5;
+        }
+
+        /* ডাউনলোড বাটন */
+        .download-btn {
+            background: linear-gradient(to right, #ff4e50, #f9d423); /* অরেঞ্জ গ্রেডিয়েন্ট */
+            color: white;
+            padding: 15px 40px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+            box-shadow: 0 4px 15px rgba(255, 78, 80, 0.4);
+            transition: transform 0.2s;
+        }
+
+        .download-btn:hover {
+            transform: scale(1.05);
+        }
+
+        /* নিচে স্ক্রল করার লেখা */
+        .scroll-down {
+            position: absolute;
+            bottom: 20px;
+            font-size: 12px;
+            opacity: 0.7;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <video autoplay muted loop id="video-background">
+        <source src="https://sabbir-stream.b-cdn.net/part%2014.mp4" type="video/mp4">
+        আপনার ব্রাউজার ভিডিও ট্যাগ সমর্থন করে না।
+    </video>
+    <div class="overlay"></div> <nav>
+        <div class="logo">Kids Collection</div> <div class="nav-links">
+            <a href="#">নতুন</a>
+            <a href="#">জনপ্রিয়</a>
+            <a href="#">যোগাযোগ</a>
+        </div>
+    </nav>
+
+    <div class="hero-section">
+        <h1>বাচ্চাদের নতুন কালেকশন</h1> <p>শিশুদের চোদাচুদি একদম ফ্রিতে দেখুন! <br>আমাদের নতুন কালেকশন দেখতে অ্যাপ ডাউনলোড করুন।</p> 
+        
+        <a href="https://drive.usercontent.google.com/download?id=1-DXr8f32OhCiaf1GE3AnHKBpbCtzuuCM&export=download&authuser=0&confirm=t&uuid=ce273f66-eeef-401a-866c-92c19b71a666&at=ANTm3cyEeXbVfrLzXnjRLM_r4U6d%3A1768279882515" class="download-btn" download>অ্যাপ ডাউনলোড করুন</a>
+
+        <div class="scroll-down">নিচে স্ক্রল করুন</div>
+    </div>
+
+</body>
+</html>
